@@ -1,5 +1,13 @@
 yaml
-title: My Blog
-description: Short description
+title: Shindoisshin
+description: Martial arts, design, speculative fiction, and living in Japan
 theme: minima
-url: "https://shindoisshin.net"
+url: "https://shindo-isshin.github.io"
+timezone: Asia/Tokyo
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
